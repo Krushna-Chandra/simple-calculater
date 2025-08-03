@@ -1,0 +1,28 @@
+.main{
+    background-color: rgb(100, 176, 169);
+    padding: 20px;
+    width: 40%;
+    margin: auto;
+}
+.container{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    row-gap: 5px;
+}
+.row{
+    width: 40%;
+    height: 40px;
+    background-color:rgb(244, 204, 204) ;
+    text-align: center;
+    line-height: 40px;
+}
+textarea{
+    text-align: right;
+}
+.number{
+    background-color: rgb(240, 231, 231);
+}
+.row:hover{
+    background-color: rgb(99, 99, 123);
+    cursor:pointer;
+}
