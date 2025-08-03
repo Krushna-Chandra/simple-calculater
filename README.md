@@ -64,7 +64,7 @@ git clone https://github.com/Krushna-Chandra/simple-calculater.git
 
 ## 🌐 Live Preview
 
-> *(Optional: Add GitHub Pages link if hosted)*
+> [Preview](https://krushna-chandra.github.io/simple-calculater/)
 
 ---
 
